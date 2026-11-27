@@ -1,0 +1,17 @@
+@font-face {
+    font-family: "vazir";
+    src: url(/Assets/Fonts/Vazir-Medium.woff) format("woff");
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "vazir";
+    font-style: normal;
+    font-weight: 700;
+    src: url(/Assets/Fonts/Vazir-Bold.woff) format("woff");
+}
+
+body{
+    font-family: "vazir";
+}

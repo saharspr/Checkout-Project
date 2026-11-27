@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Style/app.css">
+    <link rel="stylesheet" href="/Style/Font.css">
+    <title>Checkout</title>
+</head>
+<body>
+    <!-- Main Checkout Container -->
+    <main class="checkout">
+        
+    <!-- Customer Information and Shipping Form -->
+        <section class="checkout__form">
+
+        <!-- Customer Information and Shipping Form -->
+            <h2 class="checkout__title">اطلاعات کاربری شما</h2>
+            <hr class="checkout__divider">
+
+            <form action="" method="post">
+             <!-- Recipient Information -->
+              <div class="checkout__recipient-header">
+                <h3>اطلاعات تحویل گیرنده</h3>
+              </div>
+                <section class="checkout__recipient">
+                        <!-- Recipient Name -->
+                    <div class="checkout__field">
+                        <label for="first-name">نام و نام خانوادگی</label>
+                        <input type="text" id="first-name" name="fullName">
+                    </div>
+                        <!-- Recipient Phone Number -->
+                    <div class="checkout__field">
+                        <label for="phone-number">شماره تماس گیرنده</label>
+                        <input type="tel" id="phone-number" inputmode="numeric" name="phoneNumber">
+                    </div> 
+
+                    <div class="checkout__address-header">
+                        <h3>آدرس تحویل</h3>
+                        <a href="#" class="checkout__address-link"> + انتخاب آدرس</a>
+                    </div>
+
+                    <div class="checkout__field">
+                        <label for="province">استان</label>
+                        <select name="province" id="province">
+                            <option value="" disabled selected>
+                                استان را انتخاب کنید
+                            </option>
+                            <option value="tehran">تهران</option>
+                            <option value="alborz">البرز</option>
+                            <option value="gilan">گیلان</option>
+                            <option value="kordestan">کردستان</option>
+                        </select>
+                    </div>
+                    <div class="checkout__field">
+                        <label for="city">شهر</label>                        
+                        <select name="city" id="city">
+                            <option value="" disabled selected>
+                                شهر را انتخاب کنید
+                            </option>
+                            <option value="tehran">تهران</option>
+                            <option value="varamin">ورامین</option>
+                            <option value="malard">ملارد</option>
+                            <option value="eslamshahr">اسلام شهر</option>
+                        </select>
+                    </div>
+                    <div class="checkout__field">
+                        <label for="house-number">پلاک</label>
+                        <input type="number" id="house-number" name="houseNumber">                       
+                    </div>
+                    <div class="checkout__field">
+                        <label for="postal-code">کد پستی</label>
+                        <input type="text" id="postal-code" name="postalCode" maxlength="10" inputmode="numeric">
+                    </div>
+                    <div class="checkout__field checkout__field--full">
+                        <label for="address">نشانی پستی</label>
+                        <textarea
+                            id="address"
+                            name="address"
+                            placeholder="نشانی کامل خود را وارد کنید"
+                            ></textarea>
+                    </div>
+
+                </section>
+
+                <div class="checkout__shipping-header">                    
+                    <h3>انتخاب نحوه ارسال</h3>
+                    <span class="checkout__cart-count"> 3 محصول در سبد خرید</span>
+                </div>
+
+                <hr class="checkout__divider">
+
+                 <!-- Shipping Section -->
+                <section class="checkout__shipping">
+
+                     <!-- Shipping Options -->
+                    <div class="checkout__shipping-options">
+
+                        <!-- Tipax Shipping Option -->
+                        <label class="checkout__shipping-option">
+
+                            <div class="checkout__shipping-name">
+                                <input type="radio" name="shipping" value="tipax" checked>
+                                <span class="checkout__shipping-tipax">
+                                    تیپاکس با بیمه (۱ تا ۳ روز کاری)
+                                </span>
+                            </div>
+                            <span class="checkout__shipping-price">
+                                ۴۵,۰۰۰ <span>تومان</span>
+                            </span>
+
+                        </label>
+
+                        <!-- Post Shipping Option -->
+                        <label class="checkout__shipping-option">
+
+                            <div class="checkout__shipping-name">
+
+                                <input type="radio" name="shipping" value="post">
+                                <span class="checkout__shipping-post">
+                                    پست پیشتاز (۲ تا ۵ روز کاری)
+                                </span>
+
+                            </div>
+                            <span class="checkout__shipping-price">
+                                    ۸۰,۰۰۰ <span>تومان</span>
+                            </span>
+                        </label>
+                    </div>
+                </section>
+        
+             </form>
+
+        </section>
+
+        <!-- Order Summary Sidebar -->
+        <aside class="checkout__summary">
+            <!-- Order Summary Title -->
+            <h2 class="checkout__summary-title">اطلاعات خرید</h2>
+            <hr class="checkout__divider">
+             <!-- Product List -->
+            <div class="checkout__products">
+
+                            <!-- Product Item 1 -->
+                 <article class="checkout__product">
+
+                    <div class="checkout__product-image">
+                        <img src="/Assets/Images/black.png" alt="Hugo Just Different">
+                    </div>
+                    <div class="checkout__product-details">
+
+                        <h3 class="checkout__product-name">Hugo Just Different</h3>
+                        <p class="checkout__product-description">
+                            هوگو بوس جاست دیفرنت
+                        </p>
+                        <span class="checkout__product-price">
+                            ۱,۵۵۰,۰۰۰ تومان
+                        </span>
+
+                    </div>
+                         <!-- Product Actions -->
+                    <div class="checkout__product-actions">
+
+                        <span class="checkout__product-size">
+                            ۱۰۰  <span class="text">میل</span>
+                        </span>
+
+                        <div class="checkout__quantity">
+                            <button type="button" aria-label="Increase quantity">+</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Decrease quantity">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 1.25C8.62437 1.25 7.38967 2.15103 6.99186 3.47704L6.97463 3.53449C5.65627 3.68154 4.346 3.925 3.05445 4.26488L1.92427 4.5623C1.59046 4.65014 1.39106 4.99197 1.47891 5.32578C1.56675 5.65959 1.90857 5.85899 2.24239 5.77114L3.37257 5.47373C7.7169 4.33048 12.2831 4.33048 16.6274 5.47373L17.7576 5.77114C18.0914 5.85899 18.4332 5.65959 18.5211 5.32578C18.6089 4.99197 18.4095 4.65014 18.0757 4.5623L16.9455 4.26488C15.654 3.925 14.3437 3.68154 13.0254 3.53449L13.0081 3.47704C12.6103 2.15103 11.3756 1.25 10 1.25ZM11.624 3.41465C11.2889 2.85903 10.6742 2.5 10 2.5C9.32581 2.5 8.71108 2.85903 8.376 3.41465C9.4577 3.35017 10.5423 3.35017 11.624 3.41465Z" fill-rule="evenodd" clip-rule="evenodd" fill="#CC312D"/>
+                                <path d="M3.25562 6.21335C3.59812 6.17043 3.91056 6.41328 3.95348 6.75578L5.06804 15.65C5.18559 16.588 5.9831 17.2918 6.92849 17.2918H13.0715C14.0169 17.2918 14.8144 16.588 14.932 15.65L16.0465 6.75578C16.0894 6.41328 16.4019 6.17043 16.7444 6.21335C17.0869 6.25627 17.3297 6.56871 17.2868 6.91121L16.1723 15.8054C15.9763 17.3688 14.6471 18.5418 13.0715 18.5418H6.92849C5.35284 18.5418 4.02366 17.3688 3.82774 15.8054L2.71318 6.91121C2.67026 6.56871 2.91312 6.25627 3.25562 6.21335Z" fill="#CC312D"/>
+                            </svg>
+                            </button>
+                        </div>
+
+                    </div>
+
+                 </article>
+                            <!-- Product Item 2 -->
+                 <article class="checkout__product">
+
+                    <div class="checkout__product-image">
+                        <img src="/Assets/Images/blue.png" alt="Hugo Just Different">
+                    </div>
+                    <div class="checkout__product-details">
+
+                        <h3 class="checkout__product-name">Hugo Just Different</h3>
+                        <p class="checkout__product-description">
+                            هوگو بوس جاست دیفرنت
+                        </p>
+                        <span class="checkout__product-price">
+                            ۱,۵۵۰,۰۰۰ تومان
+                        </span>
+
+                    </div>
+                             <!-- Product Actions -->
+                    <div class="checkout__product-actions">
+
+                        <span class="checkout__product-size">
+                            ۱۰۰  <span class="text">میل</span>
+                        </span>
+
+                        <div class="checkout__quantity">
+                            <button type="button" aria-label="Increase quantity">+</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Decrease quantity">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 1.25C8.62437 1.25 7.38967 2.15103 6.99186 3.47704L6.97463 3.53449C5.65627 3.68154 4.346 3.925 3.05445 4.26488L1.92427 4.5623C1.59046 4.65014 1.39106 4.99197 1.47891 5.32578C1.56675 5.65959 1.90857 5.85899 2.24239 5.77114L3.37257 5.47373C7.7169 4.33048 12.2831 4.33048 16.6274 5.47373L17.7576 5.77114C18.0914 5.85899 18.4332 5.65959 18.5211 5.32578C18.6089 4.99197 18.4095 4.65014 18.0757 4.5623L16.9455 4.26488C15.654 3.925 14.3437 3.68154 13.0254 3.53449L13.0081 3.47704C12.6103 2.15103 11.3756 1.25 10 1.25ZM11.624 3.41465C11.2889 2.85903 10.6742 2.5 10 2.5C9.32581 2.5 8.71108 2.85903 8.376 3.41465C9.4577 3.35017 10.5423 3.35017 11.624 3.41465Z" fill-rule="evenodd" clip-rule="evenodd" fill="#CC312D"/>
+                                <path d="M3.25562 6.21335C3.59812 6.17043 3.91056 6.41328 3.95348 6.75578L5.06804 15.65C5.18559 16.588 5.9831 17.2918 6.92849 17.2918H13.0715C14.0169 17.2918 14.8144 16.588 14.932 15.65L16.0465 6.75578C16.0894 6.41328 16.4019 6.17043 16.7444 6.21335C17.0869 6.25627 17.3297 6.56871 17.2868 6.91121L16.1723 15.8054C15.9763 17.3688 14.6471 18.5418 13.0715 18.5418H6.92849C5.35284 18.5418 4.02366 17.3688 3.82774 15.8054L2.71318 6.91121C2.67026 6.56871 2.91312 6.25627 3.25562 6.21335Z" fill="#CC312D"/>
+                            </svg>
+                            </button>
+                        </div>
+
+                    </div>
+
+                 </article>
+                            <!-- Product Item 3 -->
+                 <article class="checkout__product">
+
+                    <div class="checkout__product-image">
+                        <img src="/Assets/Images/red.png" alt="Hugo Just Different">
+                    </div>
+                    <div class="checkout__product-details">
+
+                        <h3 class="checkout__product-name">Hugo Just Different</h3>
+                        <p class="checkout__product-description">
+                            هوگو بوس جاست دیفرنت
+                        </p>
+                        <span class="checkout__product-price">
+                            ۱,۵۵۰,۰۰۰ تومان
+                        </span>
+
+                    </div>
+                             <!-- Product Actions -->
+                    <div class="checkout__product-actions">
+
+                        <span class="checkout__product-size">
+                            ۱۰۰ <span class="text">میل</span>
+                        </span>
+
+                        <div class="checkout__quantity">
+                            <button type="button" aria-label="Increase quantity">+</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Decrease quantity">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 1.25C8.62437 1.25 7.38967 2.15103 6.99186 3.47704L6.97463 3.53449C5.65627 3.68154 4.346 3.925 3.05445 4.26488L1.92427 4.5623C1.59046 4.65014 1.39106 4.99197 1.47891 5.32578C1.56675 5.65959 1.90857 5.85899 2.24239 5.77114L3.37257 5.47373C7.7169 4.33048 12.2831 4.33048 16.6274 5.47373L17.7576 5.77114C18.0914 5.85899 18.4332 5.65959 18.5211 5.32578C18.6089 4.99197 18.4095 4.65014 18.0757 4.5623L16.9455 4.26488C15.654 3.925 14.3437 3.68154 13.0254 3.53449L13.0081 3.47704C12.6103 2.15103 11.3756 1.25 10 1.25ZM11.624 3.41465C11.2889 2.85903 10.6742 2.5 10 2.5C9.32581 2.5 8.71108 2.85903 8.376 3.41465C9.4577 3.35017 10.5423 3.35017 11.624 3.41465Z" fill-rule="evenodd" clip-rule="evenodd" fill="#CC312D"/>
+                                    <path d="M3.25562 6.21335C3.59812 6.17043 3.91056 6.41328 3.95348 6.75578L5.06804 15.65C5.18559 16.588 5.9831 17.2918 6.92849 17.2918H13.0715C14.0169 17.2918 14.8144 16.588 14.932 15.65L16.0465 6.75578C16.0894 6.41328 16.4019 6.17043 16.7444 6.21335C17.0869 6.25627 17.3297 6.56871 17.2868 6.91121L16.1723 15.8054C15.9763 17.3688 14.6471 18.5418 13.0715 18.5418H6.92849C5.35284 18.5418 4.02366 17.3688 3.82774 15.8054L2.71318 6.91121C2.67026 6.56871 2.91312 6.25627 3.25562 6.21335Z" fill="#CC312D"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                    </div>
+
+                 </article>
+
+            </div>
+                    <!-- Order Cost Summary -->
+            <div class="checkout__cost-summary">
+                <div class="checkout__cost-row">
+                    <span>خرید شما:</span>
+                    <span>۱,۴۵۰,۰۰۰ تومان</span>
+                </div>
+                <div class="checkout__cost-row">
+                    <span>هزینه ارسال:</span>
+                    <span>۰ تومان</span>
+                </div>
+
+                <hr class="checkout__divider">
+
+                    <div class="checkout__cost-row checkout__cost-row--total">
+                        <strong>مبلغ قابل پرداخت:</strong>
+                        <strong>۸,۴۵۰,۰۰۰ <span class="toman">تومان</span></strong>
+                    </div>
+            </div>
+
+            <!-- Secure Payment Information -->
+            <div class="checkout__payment-info">
+
+                <div class="checkout__payment-icon">
+                    <svg width="45" height="45" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" rx="10.2857" fill="#EBB811" fill-opacity="0.25"/>
+                    <path d="M22.7725 12.68C23.0453 12.0052 23.7057 11.5638 24.4343 11.5638H35.9269C36.9103 11.5566 37.7107 12.3498 37.7143 13.3332C37.7143 13.5629 37.6713 13.7891 37.5887 14.0008L28.788 35.8446C28.5152 36.523 27.8548 36.9645 27.1262 36.9609H15.6336C14.6502 36.9645 13.8498 36.1748 13.8462 35.1914C13.8462 34.9617 13.8893 34.7356 13.9718 34.5238L22.7725 12.68Z" fill="url(#paint0_linear_18894_893)"/>
+                    <path d="M17.9056 26.8034C22.1157 26.8034 25.5254 23.3901 25.5254 19.1836C25.5254 14.977 22.1157 11.5637 17.9056 11.5637C13.6955 11.5637 10.2857 14.977 10.2857 19.1836C10.2857 23.3937 13.6955 26.8034 17.9056 26.8034Z" fill="#0A33FF"/>
+                    <path d="M25.5254 19.1835C25.5254 23.3936 22.1049 26.8069 17.8948 26.8033C17.6292 26.8033 17.3636 26.789 17.098 26.7603L22.5787 13.1644C24.4415 14.6073 25.529 16.829 25.5254 19.1835Z" fill="url(#paint1_linear_18894_893)"/>
+                    <defs>
+                    <linearGradient id="paint0_linear_18894_893" x1="30.5647" y1="11.5853" x2="20.9672" y2="37.0183" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FFD60A"/>
+                    <stop offset="1" stop-color="#F5BE09"/>
+                    </linearGradient>
+                    <linearGradient id="paint1_linear_18894_893" x1="25.1234" y1="14.2161" x2="19.6786" y2="27.7796" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#051A80"/>
+                    <stop offset="1" stop-color="#0A33FF"/>
+                    </linearGradient>
+                    </defs>
+                    </svg>
+                </div>
+                    <p>
+                        پرداخت امن با کارت‌های عضو شتاب از طریق درگاه بانکی زرین‌پال
+                    </p>
+            </div>
+
+            <button type="button" class="checkout__pay-button">
+                پرداخت و خرید محصول
+            </button>
+
+        </aside>
+
+    </main>
+</body>
+</html>
